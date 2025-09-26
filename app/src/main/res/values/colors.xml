@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Instagram-inspired brand colors -->
+    <color name="shulepearl_primary">#405DE6</color>
+    <color name="shulepearl_secondary">#5851DB</color>
+    <color name="shulepearl_tertiary">#833AB4</color>
+    
+    <!-- Primary color variants -->
+    <color name="shulepearl_primary_container">#E8F0FF</color>
+    <color name="shulepearl_on_primary_container">#001A41</color>
+    
+    <!-- Secondary color variants -->
+    <color name="shulepearl_secondary_container">#E8E0FF</color>
+    <color name="shulepearl_on_secondary_container">#1A0E4B</color>
+    
+    <!-- Surface colors -->
+    <color name="shulepearl_surface">#FFFFFF</color>
+    <color name="shulepearl_on_surface">#262626</color>
+    <color name="shulepearl_surface_variant">#FAFAFA</color>
+    <color name="shulepearl_on_surface_variant">#8E8E8E</color>
+    
+    <!-- Background colors -->
+    <color name="shulepearl_background">#FAFAFA</color>
+    <color name="shulepearl_on_background">#262626</color>
+    
+    <!-- Outline colors -->
+    <color name="shulepearl_outline">#C7C7C7</color>
+    <color name="shulepearl_outline_variant">#E0E0E0</color>
+    
+    <!-- Functional colors -->
+    <color name="shulepearl_success">#4CAF50</color>
+    <color name="shulepearl_warning">#FF9800</color>
+    <color name="shulepearl_error">#F44336</color>
+    <color name="shulepearl_info">#2196F3</color>
+    
+    <!-- Instagram gradient colors -->
+    <color name="instagram_gradient_start">#405DE6</color>
+    <color name="instagram_gradient_middle">#5851DB</color>
+    <color name="instagram_gradient_end">#833AB4</color>
+    
+    <!-- Story ring gradient colors -->
+    <color name="story_ring_gradient_start">#FBAA47</color>
+    <color name="story_ring_gradient_middle">#D91A46</color>
+    <color name="story_ring_gradient_end">#A60F93</color>
+    
+    <!-- Text colors -->
+    <color name="text_primary">#262626</color>
+    <color name="text_secondary">#8E8E8E</color>
+    <color name="text_tertiary">#C7C7C7</color>
+    
+    <!-- Dark theme colors -->
+    <color name="shulepearl_background_dark">#000000</color>
+    <color name="shulepearl_surface_dark">#121212</color>
+    <color name="shulepearl_on_surface_dark">#FFFFFF</color>
+    <color name="shulepearl_on_background_dark">#FFFFFF</color>
+    
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_dark">#A8A8A8</color>
+    <color name="text_tertiary_dark">#737373</color>
+    
+    <!-- Common colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    
+    <!-- Like button red -->
+    <color name="like_red">#FF3040</color>
+    
+    <!-- Live indicator red -->
+    <color name="live_red">#FF0000</color>
+    
+    <!-- Verified badge blue -->
+    <color name="verified_blue">#1DA1F2</color>
+    
+    <!-- Gold for premium features -->
+    <color name="premium_gold">#FFD700</color>
+</resources>

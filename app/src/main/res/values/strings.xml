@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ShulePearl</string>
+    
+    <!-- Authentication -->
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="username">Username</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="school_code">School Code</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="create_account">Create Account</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    
+    <!-- Navigation -->
+    <string name="home">Home</string>
+    <string name="communities">Communities</string>
+    <string name="marketplace">Marketplace</string>
+    <string name="profile">Profile</string>
+    
+    <!-- Feed -->
+    <string name="stories">Stories</string>
+    <string name="your_story">Your story</string>
+    <string name="add_story">Add story</string>
+    <string name="live">LIVE</string>
+    <string name="likes">likes</string>
+    <string name="view_all_comments">View all %d comments</string>
+    <string name="add_comment">Add a comment...</string>
+    
+    <!-- Profile -->
+    <string name="posts">Posts</string>
+    <string name="followers">Followers</string>
+    <string name="following">Following</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="follow">Follow</string>
+    <string name="unfollow">Unfollow</string>
+    <string name="achievements">Achievements</string>
+    <string name="analytics">Analytics</string>
+    <string name="no_posts_yet">No posts yet</string>
+    <string name="share_first_moment">Share your first moment!</string>
+    
+    <!-- Communities -->
+    <string name="join_community">Join Community</string>
+    <string name="create_community">Create Community</string>
+    <string name="search_communities">Search communities</string>
+    <string name="members">members</string>
+    <string name="private_community">Private</string>
+    <string name="paid_community">PAID</string>
+    <string name="subscribe">Subscribe - KES %d</string>
+    
+    <!-- Marketplace -->
+    <string name="search_marketplace">Search tutoring, books, supplies...</string>
+    <string name="create_listing">Create Listing</string>
+    <string name="contact_seller">Contact</string>
+    <string name="price_range">Price Range (KES)</string>
+    <string name="location">Location</string>
+    <string name="online_services_only">Online services only</string>
+    <string name="apply_filters">Apply Filters</string>
+    <string name="filters">Filters</string>
+    <string name="min_price">Min</string>
+    <string name="max_price">Max</string>
+    <string name="no_listings_found">No listings found</string>
+    <string name="be_first_to_create">Be the first to create one!</string>
+    
+    <!-- User Types -->
+    <string name="student">Student</string>
+    <string name="parent">Parent</string>
+    <string name="teacher">Teacher</string>
+    <string name="administrator">Administrator</string>
+    
+    <!-- Categories -->
+    <string name="all">All</string>
+    <string name="general">General</string>
+    <string name="academic">Academic</string>
+    <string name="sports">Sports</string>
+    <string name="arts">Arts</string>
+    <string name="exam_prep">Exam Prep</string>
+    <string name="parent_teacher">Parent-Teacher</string>
+    <string name="announcements">Announcements</string>
+    <string name="events">Events</string>
+    <string name="tutoring">Tutoring</string>
+    <string name="counseling">Counseling</string>
+    <string name="books">Books</string>
+    <string name="uniforms">Uniforms</string>
+    <string name="supplies">Supplies</string>
+    <string name="services">Services</string>
+    <string name="other">Other</string>
+    
+    <!-- Actions -->
+    <string name="like">Like</string>
+    <string name="comment">Comment</string>
+    <string name="share">Share</string>
+    <string name="save">Save</string>
+    <string name="report">Report</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="retry">Retry</string>
+    <string name="loading">Loading...</string>
+    
+    <!-- Errors -->
+    <string name="something_went_wrong">Something went wrong</string>
+    <string name="network_error">Network error. Please check your connection.</string>
+    <string name="invalid_email">Please enter a valid email address</string>
+    <string name="password_too_short">Password must be at least 6 characters</string>
+    <string name="passwords_dont_match">Passwords do not match</string>
+    <string name="username_too_short">Username must be at least 3 characters</string>
+    <string name="display_name_required">Display name is required</string>
+    <string name="phone_number_required">Phone number is required</string>
+    <string name="school_code_required">School selection is required</string>
+    <string name="invalid_phone_number">Please enter a valid phone number</string>
+    
+    <!-- Notifications -->
+    <string name="new_like">New Like</string>
+    <string name="new_comment">New Comment</string>
+    <string name="live_stream_started">Live Stream Started</string>
+    <string name="marketplace_update">Marketplace Update</string>
+    <string name="community_update">Community Update</string>
+    <string name="urgent_alert">⚠️ Urgent Alert</string>
+    <string name="someone_liked_post">Someone liked your post</string>
+    <string name="someone_commented_post">Someone commented on your post</string>
+    <string name="someone_going_live">Someone is going live!</string>
+    <string name="new_marketplace_activity">New activity in marketplace</string>
+    <string name="new_community_activity">New activity in your community</string>
+    <string name="immediate_attention_required">Immediate attention required</string>
+    
+    <!-- Achievements -->
+    <string name="no_achievements_yet">No achievements yet</string>
+    <string name="child_activity_analytics">Child Activity Analytics</string>
+    <string name="no_analytics_data">No analytics data available</string>
+    
+    <!-- Time -->
+    <string name="now">now</string>
+    <string name="minutes_ago">%dm</string>
+    <string name="hours_ago">%dh</string>
+    <string name="days_ago">%dd</string>
+    <string name="weeks_ago">%dw</string>
+    
+    <!-- Permissions -->
+    <string name="camera_permission_required">Camera permission is required to take photos</string>
+    <string name="storage_permission_required">Storage permission is required to save photos</string>
+    <string name="location_permission_required">Location permission is required for geo-tagging</string>
+    
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="notifications">Notifications</string>
+    <string name="privacy">Privacy</string>
+    <string name="account">Account</string>
+    <string name="help">Help</string>
+    <string name="about">About</string>
+    <string name="sign_out">Sign Out</string>
+    
+    <!-- Privacy Policy -->
+    <string name="terms_privacy_text">By continuing, you agree to our Terms of Service and Privacy Policy</string>
+    
+    <!-- App Description -->
+    <string name="app_tagline">Connect • Learn • Grow</string>
+    <string name="app_description">ShulePearl is an Instagram-like social platform designed specifically for schools, connecting parents, teachers, and learners in a safe and engaging environment.</string>
+</resources>

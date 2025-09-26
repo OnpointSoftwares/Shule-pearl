@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude sensitive authentication data -->
+    <exclude domain="sharedpref" path="auth_prefs.xml"/>
+    <exclude domain="database" path="user_sessions.db"/>
+    
+    <!-- Exclude temporary files -->
+    <exclude domain="file" path="temp/"/>
+    <exclude domain="cache"/>
+    
+    <!-- Include user data -->
+    <include domain="file" path="profile_images/"/>
+    <include domain="sharedpref" path="user_preferences.xml"/>
+</full-backup-content>

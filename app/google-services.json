@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "768746472634",
+    "firebase_url": "https://mechanicfinder-d0833-default-rtdb.firebaseio.com",
+    "project_id": "mechanicfinder-d0833",
+    "storage_bucket": "mechanicfinder-d0833.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:768746472634:android:39f96ff2fc072d3c0bee83",
+        "android_client_info": {
+          "package_name": "com.example.clothchecker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtstYesKnVBHLvittaqXQktgb6UsM9t9U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:768746472634:android:18da45fb2ffb692e0bee83",
+        "android_client_info": {
+          "package_name": "com.example.mechanicfinder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtstYesKnVBHLvittaqXQktgb6UsM9t9U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:768746472634:android:38593d46cf5760ec0bee83",
+        "android_client_info": {
+          "package_name": "com.shulepearl.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtstYesKnVBHLvittaqXQktgb6UsM9t9U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
